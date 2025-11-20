@@ -17,19 +17,23 @@
         <activity
             android:name="detailFetcher.Description"
             android:theme="@style/AppTheme.NoActionBar"
-            android:screenOrientation="portrait"/>
+            android:screenOrientation="portrait"
+            android:exported="false"/>
         <activity
             android:name="detailFetcher.SignUp"
             android:theme="@style/AppTheme.NoActionBar"
-            android:screenOrientation="portrait"/>
+            android:screenOrientation="portrait"
+            android:exported="false"/>
         <activity
             android:name="detailFetcher.LoginPage"
             android:theme="@style/AppTheme.NoActionBar"
-            android:screenOrientation="portrait"/>
+            android:screenOrientation="portrait"
+            android:exported="false"/>
         <activity
             android:name="splashScreen.Splash"
             android:theme="@style/AppTheme.NoActionBar"
-            android:screenOrientation="portrait">
+            android:screenOrientation="portrait"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -39,10 +43,10 @@
             android:name=".MainActivity"
             android:label="@string/app_name"
             android:theme="@style/AppTheme.NoActionBar"
-            android:screenOrientation="portrait"/>
+            android:screenOrientation="portrait"
+            android:exported="false"/>
 
-        <receiver android:process=":remote" android:name=".broadcastreceiver.AlarmReceiver"
-            android:permission="TODO">
+        <receiver android:process=":remote" android:name=".broadcastreceiver.AlarmReceiver" android:exported="false">
         </receiver>
 
 
